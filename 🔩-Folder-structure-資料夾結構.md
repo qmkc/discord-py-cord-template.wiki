@@ -4,9 +4,9 @@
 ├─<a href="./bot">bot</a>
 │ ├─<a href="./bot/cogs">cogs</a>
 │ │ └─<a href="./bot/cogs/admin">admin</a>
-│ │    ├─<a href="./bot/cogs/admin/i18n">i18n</a>
-│ │    │ └ <a href="./bot/cogs/admin/i18n/clear.yaml">clear.yaml</a>
-│ │    └ <a href="./bot/cogs/admin/clear.py">clear.py</a>
+│ │   ├─<a href="./bot/cogs/admin/i18n">i18n</a>
+│ │   │ └ <a href="./bot/cogs/admin/i18n/clear.yaml">clear.yaml</a>
+│ │   └ <a href="./bot/cogs/admin/clear.py">clear.py</a>
 │ ├─core
 │ │ ├ bot.py
 │ │ ├ events.py
