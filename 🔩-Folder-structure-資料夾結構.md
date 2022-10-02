@@ -1,6 +1,5 @@
 <pre>
-<code>
-/
+<code>/
 ├─<a href="./.vscode">.vscode</a>
 ├─<a href="./bot">bot</a>
 │ ├─<a href="./bot/cogs">cogs</a>
